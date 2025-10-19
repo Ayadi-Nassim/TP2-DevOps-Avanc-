@@ -34,7 +34,7 @@ def after_request(response):
 
 @app.route('/status', methods=['GET'])
 def status():
-    logger.info("Status endpoint called")
+    logger.info("Status endpoint called 1 ")
     return jsonify({
         "status": "ok",
         "message": "Serveur fonctionne",
